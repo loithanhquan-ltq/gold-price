@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T16:22:41.406585+07:00",
+  "updated_at": "2026-12-19T16:01:11.721196+07:00",
   "sjc": {
     "source": "SJC",
     "currency": "VND",
     "unit": "tael",
-    "buy_price": 132000000.0,
-    "sell_price": 136000000.0,
+    "buy_price": 131500000.0,
+    "sell_price": 135500000.0,
     "high": null,
     "low": null
   },
@@ -13,20 +13,12 @@
     "source": "INTERNATIONAL",
     "currency": "USD",
     "unit": "troy_oz",
-    "buy_price": 3673.0,
-    "sell_price": 3673.0,
-    "high": 3731.8,
-    "low": 3669.2
+    "buy_price": 3641.54,
+    "sell_price": 3641.54,
+    "high": null,
+    "low": null
   },
   "history": [
-    {
-      "date": "2026-09-18",
-      "sjc_buy": 144600000.0,
-      "sjc_sell": 147600000.0,
-      "intl_price": 4392.03,
-      "intl_high": null,
-      "intl_low": null
-    },
     {
       "date": "2026-09-19",
       "sjc_buy": 144600000.0,
@@ -788,14 +780,23 @@
       "intl_high": 3731.8,
       "intl_low": 3669.2,
       "eur_vnd": 27957.53
+    },
+    {
+      "date": "2026-12-19",
+      "sjc_buy": 131500000.0,
+      "sjc_sell": 135500000.0,
+      "intl_price": 3641.54,
+      "intl_high": null,
+      "intl_low": null,
+      "eur_vnd": 27793.09
     }
   ],
   "eur_vnd": {
     "source": "EURVND",
     "currency": "VND",
     "unit": "EUR",
-    "buy_price": 27957.525791,
-    "sell_price": 27957.525791,
+    "buy_price": 27793.092863,
+    "sell_price": 27793.092863,
     "high": null,
     "low": null
   }
